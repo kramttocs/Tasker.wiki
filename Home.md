@@ -2,7 +2,7 @@ Welcome to the Tasker wiki!
 
 http://www.pocketables.com/2013/05/how-to-import-tasksprofilesscenesprojects-into-tasker.html
 
-For the BI (Blue Iris Security Software) scripts:
+## For the BI (Blue Iris Security Software) scripts:
 
 A couple examples of my usage -
 I have a profile for when I connect (and leave [exit task]) to my home wifi. It then checks to see if it's a work day during work hours and sets BI to Home Temp (and opens my garage door :) ) assuming I am on lunch. Then the exit task for that profile sets it to Home Run
@@ -39,3 +39,12 @@ I have several shortcuts for the 'Set XXXXX' tasks on my desktop that allow me t
       Combines IsWorkDay and IsWorkTime. Not really used for BI only but my 'At Home' task uses this to decide whether to run certain tasks
    15. IsWorkTime
       Determines if it's during work hours (for instance when I come home for lunch). Set to 8-5
+
+
+## For the MyQ (Chamberlain/Liftmaster garage doors) scripts:
+
+I hope to have a guide for finding the device id but for now, search on smartthings forum.
+You'll need to modify 3 values in the Login task. Replace the # signs and text with the appropriate values.
+###YOURUSERNAMEHERE###
+###YOURDEVIDHERE###
+#YOURPASSWORDHERE###
