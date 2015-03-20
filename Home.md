@@ -45,6 +45,6 @@ I have several shortcuts for the 'Set XXXXX' tasks on my desktop that allow me t
 
 I hope to have a guide for finding the device id but for now, search on smartthings forum.
 You'll need to modify 3 values in the Login task. Replace the # signs and text with the appropriate values.
-###YOURUSERNAMEHERE###
-###YOURDEVIDHERE###
-#YOURPASSWORDHERE###
+YOURUSERNAMEHERE
+YOURDEVIDHERE
+YOURPASSWORDHERE
