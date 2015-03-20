@@ -1,5 +1,7 @@
 Welcome to the Tasker wiki!
 
+http://www.pocketables.com/2013/05/how-to-import-tasksprofilesscenesprojects-into-tasker.html
+
 For the BI (Blue Iris Security Software) scripts:
 
 A couple examples of my usage -
